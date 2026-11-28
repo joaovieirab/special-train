@@ -50,27 +50,3 @@ int Slinear(int sample, Istack * stack)
     }
     return position;
 }
-
-/*TESTES*/
-
-int main()
-{
-    /*Iqueue * queue1;
-    queue1 = empty_queue_gen();
-    enqueue(&queue1, 1);
-    enqueue(&queue1, 3);
-    enqueue(&queue1, 8);
-    enqueue(&queue1, 147);
-    enqueue(&queue1, 190);
-    printf("%d\n", Qlinear(147, queue1));*/
-    Istack * stack1;
-    stack1 = empty_stack_gen();
-    push(&stack1, 190);
-    push(&stack1, 147);
-    push(&stack1, 8);
-    push(&stack1, 3);
-    push(&stack1, 1);
-    printf("%d\n", Slinear(147, stack1));
-    print_stack(stack1);
-    return 0;
-}
