@@ -1,6 +1,4 @@
 #include<stdio.h>
-#include"../structures/queue_algorithms.cpp"
-#include"../structures/stack_algorithms.cpp"
 
 int Vbinary(int elem, int length, int vector[])
 {
