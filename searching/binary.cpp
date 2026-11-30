@@ -17,14 +17,3 @@ int Vbinary(int elem, int length, int vector[])
     }
     return right;
 }
-
-/*TESTES*/
-
-int main()
-{
-    int vec[] = {90, 190, 1890, 1895, 1900};
-    int pos;
-    pos = Vbinary(1895, 5, vec);
-    printf("%d\n", pos);
-    return 0;
-}
