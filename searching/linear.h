@@ -19,10 +19,10 @@
 int Vlinear(int elem, int length, int vector[]);
 
 /**
- * @brief Linear search for sorted queue data structure of integers elements.
+ * @brief Linear search for sorted queue node data structure of integers elements.
  * 
  * @param sample Integer value to be searched.
- * @param queue Pointer for a queue data structure of integer elements.
+ * @param queue Pointer for a queue node data structure of integer elements.
  * 
  * @note The algorithm only aplies for a ascending queue data structure.
  * @note If the queue is empty, prints an warning message and exit the program.
@@ -32,3 +32,18 @@ int Vlinear(int elem, int length, int vector[]);
  */
 
 int Qlinear(int sample, Iqueue * queue);
+
+/**
+ * @brief Linear search for sorted stack node data structure of integers elements.
+ * 
+ * @param sample Integer value to be searched.
+ * @param queue Pointer for a stack node data structure of integer elements.
+ * 
+ * @note The algorithm only aplies for a ascending stack node data structure.
+ * @note If the stack is empty, prints an warning message and exit the program.
+ * @note By default, the first position is equal to '0'
+ * 
+ * @return the position in the stack of the specified element.
+ */
+
+int Slinear(int sample, Istack * stack);
