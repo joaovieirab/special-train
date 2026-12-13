@@ -71,3 +71,42 @@ int len(Istack * stack)
         length++;
     return length;
 }
+
+Istack * vec2stack(int length, int vec[])
+{
+    if(length <=  0)
+    {
+        printf("Array length out of bounds. length should be greater then 1\n");
+        exit(-1);
+    }
+    else
+    {
+        Istack * new_stack;
+        new_stack = (Istack *) malloc(sizeof(Istack));
+        new_stack->top = (Inode *) malloc(sizeof(Inode));
+        new_stack->top->empty = 0;
+        new_stack->top->elem = vec[0];
+        Inode * cursor, * new_node;
+        cursor = new_stack->top;
+        int i;
+        for(i = 1; i < length; i++)
+        {
+            new_node = (Inode *) malloc(sizeof(Inode));
+            new_node->elem = vec[i];
+            new_node->empty = 0;
+            cursor->next = new_node;
+            cursor = new_node;
+        }
+        cursor->next = NULL;
+        return new_stack;
+    }
+}
+
+int main()
+{
+    int vec[] = {1, 45, 6789, 123, 90};
+    Istack * new_stack;
+    new_stack = vec2stack(5, vec);
+    print_stack(new_stack);
+    return 0;
+}
