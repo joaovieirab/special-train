@@ -114,3 +114,37 @@ Iqueue * vec2queue(int length, int vec[])
     }
 }
 
+int * queue2vec(int length, Iqueue * queue)
+{
+    if(queue->head->empty == 1)
+    {
+        printf("The list is empty!\n");
+        exit(-1);
+    }
+    int * new_vec;
+    new_vec = (int *) malloc((length + 1)*sizeof(int));
+    Inode * cursor;
+    int i;
+    i = 0;
+    for(cursor = queue->head; cursor != NULL; cursor = cursor->next)
+    {
+        new_vec[i] = cursor->elem;
+        i++;
+    }
+    return new_vec;
+}
+
+int main()
+{
+    int vec[] = {1, 456, 789, 12, 156};
+    Iqueue * queue1;
+    queue1 = vec2queue(5, vec);
+    int * new_vec;
+    new_vec = queue2vec(5, queue1);
+    int i;
+    for(i = 0; i < 5; i++)
+        printf("%d\n", new_vec[i]);
+    //print_queue(queue1);
+    return 0;
+}
+
