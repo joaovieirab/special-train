@@ -102,11 +102,25 @@ Istack * vec2stack(int length, int vec[])
     }
 }
 
-int main()
+int * stack2vec(int length, Istack * stack)
 {
-    int vec[] = {1, 45, 6789, 123, 90};
-    Istack * new_stack;
-    new_stack = vec2stack(5, vec);
-    print_stack(new_stack);
-    return 0;
+    if(stack->top->empty == 1)
+    {
+        printf("The queue is empty\n");
+        exit(-1);
+    }
+    else
+    {
+        int * new_vec;
+        new_vec = (int *) malloc((length + 1)*sizeof(int));
+        Inode * cursor;
+        int i;
+        i = 0;
+        for(cursor = stack->top; cursor != NULL; cursor = cursor->next)
+        {
+            new_vec[i] = cursor->elem;
+            i++;
+        }
+        return new_vec;
+    }
 }
