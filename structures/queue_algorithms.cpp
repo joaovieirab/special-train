@@ -134,17 +134,3 @@ int * queue2vec(int length, Iqueue * queue)
     return new_vec;
 }
 
-int main()
-{
-    int vec[] = {1, 456, 789, 12, 156};
-    Iqueue * queue1;
-    queue1 = vec2queue(5, vec);
-    int * new_vec;
-    new_vec = queue2vec(5, queue1);
-    int i;
-    for(i = 0; i < 5; i++)
-        printf("%d\n", new_vec[i]);
-    //print_queue(queue1);
-    return 0;
-}
-
