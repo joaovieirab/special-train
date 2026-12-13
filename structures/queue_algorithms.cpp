@@ -81,3 +81,36 @@ int tail(Iqueue * queue)
 {
     return queue->tail->elem;
 }
+
+Iqueue * vec2queue(int length, int vec[])
+{
+    if(length <=  0)
+    {
+        printf("Array length out of bounds. length should be greater then 1\n");
+        exit(-1);
+    }
+    else
+    {
+        Iqueue * new_queue;
+        new_queue = (Iqueue *) malloc(sizeof(Iqueue));
+        new_queue->head = (Inode *) malloc(sizeof(Inode));
+        new_queue->head->empty = 0;
+        new_queue->head->elem = vec[0];
+        new_queue->tail = (Inode *) malloc(sizeof(Inode));
+        int i;
+        Inode * new_node, * cursor;
+        cursor = new_queue->head;
+        for(i = 1; i < length; i++)
+        {
+            new_node = (Inode *) malloc(sizeof(Inode));
+            new_node->elem = vec[i];
+            new_node->empty = 0;
+            cursor->next = new_node;
+            cursor = new_node;
+        }
+        cursor->next = NULL;
+        new_queue->tail = cursor;
+        return new_queue;   
+    }
+}
+
