@@ -1,7 +1,6 @@
 #include<stdio.h>
 #include<stdlib.h>
 
-
 /*QUICKSORT*/
 
 int partition(int ini, int end, int vector[])
@@ -70,13 +69,3 @@ void Vmergesort(int ini, int end, int vec[])
     }
 }
 
-int main()
-{
-    int vector[] = {182, 156, 190, 167};
-    int i;
-    //Vmergesort(0, 4, vector);
-    Vquicksort(0, 3, vector);
-    for(i = 0; i < 4; i++)
-        printf("%d\n", vector[i]);
-    return 0;
-}
