@@ -79,4 +79,16 @@ int head(Iqueue * queue);
 
 int tail(Iqueue * queue);
 
+/**
+ * @brief Convert an integer array to a queue data structure of integer elements.
+ * 
+ * @param length integer value representing the array number of elements
+ * @param vec pointer to an array of integer elements
+ * 
+ * @note If length <= 0, prints an warning message and exit program
+ * 
+ * @return pointer to a new queue data structure with the array elements
+ */
+
+Iqueue * vec2queue(int length, int vec[]);
 #endif
