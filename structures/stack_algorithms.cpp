@@ -109,6 +109,11 @@ int * stack2vec(int length, Istack * stack)
         printf("The queue is empty\n");
         exit(-1);
     }
+    if(length <=  0)
+    {
+        printf("Array length out of bounds. length should be greater then 1\n");
+        exit(-1);
+    }
     else
     {
         int * new_vec;
