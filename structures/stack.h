@@ -71,4 +71,17 @@ void pop(Istack ** stack);
  */
 
 int len(Istack * stack);
+
+/**
+ * @brief Convert an array of integer elements to a stack data structure of integer elements.
+ * 
+ * @param length integer value representing the number of elements of the array.
+ * @param vec pointer for an array of integer elements.
+ * 
+ * @note If length <= 0, prints an warning message and exit program.
+ * 
+ * @return pointer to a new stack data structure.
+ */
+
+Istack * vec2stack(int length, int vec[]);
 #endif
