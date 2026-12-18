@@ -91,4 +91,18 @@ int tail(Iqueue * queue);
  */
 
 Iqueue * vec2queue(int length, int vec[]);
+
+/**
+ * @brief Convert an queue node data structure of integer elements to an integer array.
+ * 
+ * @param length integer value representing the number of elements of the queue.
+ * @param queue pointer for a queue node data structure of integer elements.
+ * 
+ * @note If length <= 0, prints an warning message and exit program.
+ * @note If the queue is empty, prints an warning message and exit program.
+ * 
+ * @return pointer to a new integer array data structure with the queue elements.
+ */
+
+int * queue2vec(int length, Iqueue * queue);
 #endif

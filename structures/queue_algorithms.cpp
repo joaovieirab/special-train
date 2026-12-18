@@ -121,6 +121,11 @@ int * queue2vec(int length, Iqueue * queue)
         printf("The list is empty!\n");
         exit(-1);
     }
+    if(length <=  0)
+    {
+        printf("Queue length out of bounds. length should be greater then 1\n");
+        exit(-1);
+    }
     int * new_vec;
     new_vec = (int *) malloc((length + 1)*sizeof(int));
     Inode * cursor;
